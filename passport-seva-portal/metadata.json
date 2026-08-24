@@ -1,0 +1,6 @@
+{
+  "name": "Passport Seva Portal",
+  "description": "Modern, accessible redesign of the Indian Passport Seva portal featuring authentic citizen registration & login, streamlined application wizard, real-time ARN tracking, specimen passport generation, PSK appointment locator, and push notifications.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
